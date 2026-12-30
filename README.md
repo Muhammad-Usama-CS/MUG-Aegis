@@ -28,7 +28,7 @@ This is an unsigned portable application. Verify the download before running it.
 
 - [Classic YARA](https://github.com/VirusTotal/yara) scanner and compiler. See Support/YARA/COPYING.txt.
 - 1564 YARA rule files from [Elastic](https://github.com/elastic/protections-artifacts), [Yara-Rules](https://github.com/Yara-Rules/rules) and local starters. See each collection's license under Support/YARA/Rules. Validate before scanning. Some rules require external inputs. Test with Support/Examples/yara-demo-target.txt.
-- [ClamAV 1.5.4](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.5.4) command-line scanner and FreshClam with main, daily and bytecode databases. Open Antivirus and choose ClamAV. See Support/Scanners/ClamAV/COPYING.txt and COPYING for licenses. The scanner runs as a separate executable. The unmodified source archive is in Support/ThirdParty/clamav-1.5.4.tar.gz.
+- [ClamAV 1.5.4](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.5.4) command-line scanner and FreshClam with main, daily and bytecode databases. Open Antivirus and choose ClamAV. See Support/Scanners/ClamAV/COPYING.txt and COPYING for licenses. The scanner runs as a separate executable. The unmodified source archive in Support/ThirdParty/clamav-1.5.4.tar.gz.
 
 ## Optional integrations
 
